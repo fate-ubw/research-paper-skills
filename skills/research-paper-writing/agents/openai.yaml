@@ -1,4 +1,0 @@
-interface:
-  display_name: "Research Paper Writing"
-  short_description: "Build evidence-backed comparisons and draft research papers"
-  default_prompt: "Use $research-paper-writing to audit the sources and draft a related work comparison."
