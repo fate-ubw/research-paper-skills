@@ -1,0 +1,5 @@
+method,dimension,value,kind,source
+Demo A,State,After submission,reported,Fictional protocol A §2
+Demo A,Scoring,One joint verdict,reported,Fictional protocol A §3
+Demo B,State,Before and after submission,proposed,Fictional plan B §1
+Demo B,Scoring,,unknown,
